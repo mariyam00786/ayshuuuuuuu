@@ -951,6 +951,17 @@ body {
   animation: heartPulse 1.3s ease-in-out infinite;
 }
 
+.prayer-icon {
+  display: inline-block;
+  animation: prayerFloat 2s ease-in-out infinite;
+  vertical-align: middle;
+}
+
+@keyframes prayerFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-2px) scale(1.08); }
+}
+
 @keyframes heartPulse {
   0%, 100% { transform: scale(1); }
   15% { transform: scale(1.25); }
