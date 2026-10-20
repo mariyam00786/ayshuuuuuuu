@@ -14,7 +14,15 @@
       const legacy = ['pathu', 'pathuu', 'ayshu', 'ayshuuuuuuuuuu'];
       return (!saved || legacy.includes(saved.toLowerCase())) ? 'Mhd Faman' : saved;
     })(),
-    wishMessage: localStorage.getItem('bday_wish_message') || '',
+    wishMessage: (function() {
+      const saved = localStorage.getItem('bday_wish_message');
+      if (saved && saved.includes('the sweetest, most wonderful soul')) {
+        const updated = saved.replace('the sweetest, most wonderful soul', 'the most wonderful soul');
+        try { localStorage.setItem('bday_wish_message', updated); } catch (e) {}
+        return updated;
+      }
+      return saved || '';
+    })(),
     isMusicPlaying: false,
     audioCtx: null,
     musicBoxInterval: null,
