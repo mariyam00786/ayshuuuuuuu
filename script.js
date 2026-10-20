@@ -1,6 +1,6 @@
 /* =========================================================
    DIGITAL BIRTHDAY CARD - JAVASCRIPT
-   Interactive 5-Stage Engine for ayshuuuuuuuuuu's Birthday Website
+   Interactive 5-Stage Engine for Mhd Faman's Birthday Website
    ========================================================= */
 
 (function () {
@@ -11,7 +11,8 @@
     currentStage: 1,
     friendName: (function() {
       const saved = localStorage.getItem('bday_friend_name');
-      return (!saved || saved.toLowerCase() === 'pathu' || saved.toLowerCase() === 'pathuu') ? 'ayshuuuuuuuuuu' : saved;
+      const legacy = ['pathu', 'pathuu', 'ayshu', 'ayshuuuuuuuuuu'];
+      return (!saved || legacy.includes(saved.toLowerCase())) ? 'Mhd Faman' : saved;
     })(),
     wishMessage: localStorage.getItem('bday_wish_message') || '',
     isMusicPlaying: false,
@@ -318,7 +319,7 @@
     }
   }
 
-  // --- STAGE 5: Illustrated Letter Frame + Wishes for ayshuuuuuuuuuu ---
+  // --- STAGE 5: Illustrated Letter Frame + Wishes for Mhd Faman ---
   function startStage5() {
     wishesRecipientName.innerText = `Dearest ${state.friendName},`;
     if (state.wishMessage) {
@@ -728,7 +729,7 @@
   }
 
   savePersonalizationBtn.addEventListener('click', () => {
-    const newName = inputFriendName.value.trim() || 'ayshuuuuuuuuuu';
+    const newName = inputFriendName.value.trim() || 'Mhd Faman';
     const newMessage = inputWishMessage.value.trim();
 
     state.friendName = newName;

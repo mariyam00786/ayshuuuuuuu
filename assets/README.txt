@@ -1,5 +1,5 @@
 =======================================================
-HOW TO ADD YOUR IMAGES, VIDEO & MUSIC FOR AYSHUUUUUUUUUU
+HOW TO ADD YOUR IMAGES, VIDEO & MUSIC FOR MHD FAMAN
 =======================================================
 
 You can place your files directly in this "assets" folder or in the main folder!
