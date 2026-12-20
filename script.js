@@ -16,10 +16,14 @@
     })(),
     wishMessage: (function() {
       const saved = localStorage.getItem('bday_wish_message');
-      if (saved && saved.includes('the sweetest, most wonderful soul')) {
-        const updated = saved.replace('the sweetest, most wonderful soul', 'the most wonderful soul');
-        try { localStorage.setItem('bday_wish_message', updated); } catch (e) {}
-        return updated;
+      if (
+        saved &&
+        (saved.includes('Happy Birthday to the most wonderful soul!') ||
+         saved.includes('Happy Birthday to the sweetest, most wonderful soul!')) &&
+        saved.includes('endless sunshine, giggles, cozy moments')
+      ) {
+        try { localStorage.removeItem('bday_wish_message'); } catch (e) {}
+        return '';
       }
       return saved || '';
     })(),
